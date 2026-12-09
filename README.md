@@ -1,6 +1,14 @@
 # 具身智能体策略 · 中文交互教程
 
+**中文教程作者 Xiong Zeng** · [GitHub 主页](https://github.com/zengxiong111) · [个人网站](https://zengxiong111.github.io/zengxiong.github.io/)
+
 独立编写的中文教学网站，受 [Agentic Policies: A Tutorial](https://agenticpolicies.org/tutorial/)（Benjamin A. Christie、Simon Stepputtis、Dylan P. Losey）启发。**非原网站的官方中文翻译，不包含原站源码、资产或模型权重。**
+
+## 相关仓库
+
+- 本站源码与交互实验 [agentic-policies-zh](https://github.com/zengxiong111/agentic-policies-zh)
+- 机器人动力学、仿真与机器人学习讲义 [Foundation of Embodied AI](https://github.com/zengxiong111/Foundation_of_Embodied_AI)
+- 具身 Agent 运行时、后训练与部署 [Fast-RUA](https://github.com/roboterax/Fast-RUA)
 
 ## 内容
 
