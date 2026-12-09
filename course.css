@@ -1,0 +1,81 @@
+.course-detail {
+  margin-top: 18px;
+}
+
+.course-detail summary {
+  color: var(--accent);
+  padding-block: 4px;
+}
+
+.course-exercise {
+  margin-bottom: 16px;
+}
+
+.course-exercise h4 {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.course-table {
+  overflow-wrap: anywhere;
+}
+
+.course-table caption {
+  color: var(--muted);
+  font-size: 13px;
+  text-align: left;
+}
+
+.course-table th[scope="row"] {
+  background: transparent;
+}
+
+.course-fields {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 125px), 1fr));
+  gap: 8px;
+}
+
+.course-output {
+  display: block;
+  min-height: 50px;
+  margin-top: 10px;
+}
+
+.course-sample {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.course-sample dt {
+  font-weight: 650;
+}
+
+.course-sample dd {
+  margin: 0;
+}
+
+.course-sample pre {
+  min-height: 45px;
+  margin: 4px 0 0;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.course-rewards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  min-width: 0;
+  padding: 6px 12px 9px;
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.course-rewards legend,
+.course-source {
+  color: var(--muted);
+  font-size: 13px;
+}

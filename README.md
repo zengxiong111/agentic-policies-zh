@@ -11,12 +11,17 @@
 5. 记忆：统计、检索与复现实验
 6. 安全：警告、独立运行时守卫与事实报告
 7. Push-A：形状迁移及规则策略设计
+8. 后端适配与仿真评估：观测、动作与验收契约
+9. 从 Episode 到 SFT 与在线 RL：监督样本、Loss Mask、组内优势
+10. 实时推理与 Sim-to-Real：端到端延迟、接口与坐标对齐
+
+网页还包含 RGB-D 反投影、SFT 样本查看和 GRPO 奖励比较三个交互练习。扩展内容参考《具身智能 Agent Harness：原理、实现、训练与部署》第三版，练习使用教学数据。
 
 实验台使用独立 JavaScript 二维运动学近似，不是原项目的刚体接触仿真。默认规则基线不是语言模型；可选连接支持 OpenAI Chat Completions API 的本地模型服务。不能用于真实机器人控制或安全认证。
 
 ## 本地运行
 
-直接打开 `index.html`（与 `app.js` 保持在同一目录），或者：
+将网页源码保存在同一目录，直接打开 `index.html`，或运行以下命令。
 
 ```bash
 python -m http.server 8000
@@ -27,7 +32,7 @@ python -m http.server 8000
 ## GitHub Pages 部署
 
 1. 在 [GitHub 新建仓库](https://github.com/new)，Owner 为 `zengxiong111`，建议名称 `agentic-policies-zh`，选择 Public。
-2. 上传 `index.html`、`app.js`、`README.md` 至默认分支根目录（不要将外层文件夹作为路径）。
+2. 上传 `index.html`、`app.js`、`course.js`、`course.css`、`README.md` 至默认分支根目录。
 3. Settings → Pages → Build and deployment → Source: Deploy from a branch → `main` → `/(root)` → Save。
 4. 待 Pages 部署完成，访问 Settings → Pages 中显示的 URL。
 
@@ -35,7 +40,7 @@ python -m http.server 8000
 
 ```bash
 git init -b main
-git add index.html app.js README.md
+git add index.html app.js course.js course.css README.md
 git commit -m "Add independent Chinese interactive agentic policy tutorial"
 git remote add origin https://github.com/zengxiong111/agentic-policies-zh.git
 git push -u origin main
